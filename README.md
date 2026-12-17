@@ -87,7 +87,7 @@ cd mcity_data_engine
 python3 -m venv .venv
 source .venv/bin/activate
 pip install --upgrade pip
-pip install -r requirements.txt
+pip install --build-constraint build-constraints.txt -r requirements.txt
 ```
 
 Login with your [Weights and Biases](https://wandb.ai/) and [Hugging Face](https://huggingface.co/) accounts:
@@ -148,7 +148,7 @@ git add .gitmodules $(git submodule foreach --quiet 'echo $name')
 ├── .gitattributes              # Rules for handling files like Notebooks during commits
 ├── .gitmodules                 # Configuration for managing Git submodules
 ├── .secret                     # Secret tokens (not tracked by Git)
-└── requirements.txt            # Python dependencies (pip install -r requirements.txt)
+└── requirements.txt            # Python dependencies (see Local Execution)
 ```
 
 ## Training
