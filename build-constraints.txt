@@ -1,2 +1,0 @@
-# Build-time only: the imgaug fork's setup.py needs pkg_resources (removed in setuptools 81).
-setuptools<81
