@@ -33,4 +33,4 @@ jobs:
     - name: Install dependencies
       run: |
         source venv/bin/activate
-        if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
+        if [ -f requirements.txt ]; then pip install --build-constraint build-constraints.txt -r requirements.txt; fi
